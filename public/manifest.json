@@ -1,0 +1,25 @@
+{
+  "short_name": "ArtLog",
+  "name": "ArtLog - Diário de Produção Artística",
+  "description": "Monitore suas horas de desenho e pintura",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "type": "image/png",
+      "sizes": "192x192",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "type": "image/png",
+      "sizes": "512x512",
+      "purpose": "any maskable"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#6C63FF",
+  "background_color": "#0f0f13",
+  "orientation": "portrait-primary",
+  "categories": ["productivity", "lifestyle"]
+}
